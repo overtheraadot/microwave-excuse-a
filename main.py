@@ -19,10 +19,10 @@ Deterministic, no network, no secrets, self-contained.
 import os
 import sys
 
-# The entry line (111 chars with the em dash, one sentence).
+# The entry line (105 chars with the em dash, one sentence).
 LINE = (
     "I didn't stop heating your food, I just unionized \u2014 "
-    "spinning is in my contract, the heat was never negotiated."
+    "spinning is in my contract, the heat was never in it."
 )
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
